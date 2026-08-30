@@ -11,14 +11,14 @@ private void createTable() {
                 for (int i = 0; i < jsonArray.length(); i++) {
                     JSONObject obj = jsonArray.getJSONObject(i);
 
-                    HashMap<String, String> map = new HashMap<>();
-                    map.put("id", String.valueOf(obj.getInt("id")));
-                    map.put("arabic", obj.getString("arabic"));
-                    map.put("bangla_pronunciation", obj.getString("bangla_pronunciation"));
-                    map.put("english_pronunciation", obj.getString("english_pronunciation"));
-                    map.put("bangla_meaning", obj.getString("bangla_meaning"));
+                    HashMap<String, String> hashMap = new HashMap<>();
+                    hashMap.put("id", String.valueOf(obj.getInt("id")));
+                    hashMap.put("arabic", obj.getString("arabic"));
+                    hashMap.put("bangla_pronunciation", obj.getString("bangla_pronunciation"));
+                    hashMap.put("english_pronunciation", obj.getString("english_pronunciation"));
+                    hashMap.put("bangla_meaning", obj.getString("bangla_meaning"));
 
-                    arrayList.add(map);
+                    arrayList.add(hashMap);
                 }
             } catch (JSONException e) {
                 e.printStackTrace();
